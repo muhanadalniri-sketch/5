@@ -1,0 +1,21 @@
+{
+  "name": "Work Manager - Oman Oil & NAMA",
+  "short_name": "WorkMgr",
+  "description": "Offline-first PWA for Oman Oil WOs and NAMA WNSC records.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#1E90FF",
+  "icons": [
+    {
+      "src": "/icons/icon-192.svg",
+      "type": "image/svg+xml",
+      "sizes": "192x192"
+    },
+    {
+      "src": "/icons/icon-512.svg",
+      "type": "image/svg+xml",
+      "sizes": "512x512"
+    }
+  ]
+}

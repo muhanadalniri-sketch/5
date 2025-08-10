@@ -1,0 +1,16 @@
+{
+  "name": "omanoil-nama-monorepo",
+  "private": true,
+  "version": "1.0.0",
+  "workspaces": [
+    "web-pwa",
+    "packages/*"
+  ],
+  "scripts": {
+    "lint": "echo \"Run project-specific linters\"",
+    "format": "prettier -w ."
+  },
+  "devDependencies": {
+    "prettier": "^3.3.3"
+  }
+}
